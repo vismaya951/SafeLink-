@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+    <head>
+        <title>Safe Link - Fake Link Detector</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="top-section">
+            <div class="logo-section">
+                <img src="https://cdn-icons-png.flaticon.com/512/2913/2913133.png" class="logo">
+                <h1 id="heading">SafeLink+</h1>
+            </div>
+            <p id="para">Smart Phishing Risk Analyzer</p>
+            <div class="card">
+                <h2><b>Check Suspicious Links Before Clicking</b></h2>
+                <p class="subtext">
+                    Analyze any link to detect phishing or fake websites Before
+                    they harm your device or steal your information.
+                </p>
+                <div class="input-box">
+                    <input type="text" placeholder="Enter URL here" id="urlInput">
+                    <button id="checkBtn">Check Now</button>
+                </div>
+                <div class="result-card" id="resultCard" style="display: none;">
+                    <h3 id="statusText"></h3>
+                    <p id="riskScore"></p>
+                    <hr>
+                    <ul id="detailsList"></ul>
+                    <p id="footer">rule based phishing detection</p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
